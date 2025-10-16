@@ -1,0 +1,11 @@
+*{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Documents/socially_img"
+		}
+	],
+	"settings": {}
+}
